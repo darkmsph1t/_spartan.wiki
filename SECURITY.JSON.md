@@ -56,26 +56,26 @@
      * "**id**": 
      * "**length**": 128, => Number, _default: 128_
        * "**entropy**": [64,"prng","sha1"], => Array, _bits, generation method, generation algorithm_
-       * "invalidOnLogout": true, => Boolean, _default :true_
-       * "regenerateOnAuth": true, => Boolean, _default: true_
-       * "forceLogoutOnWindowClose": true => Boolean, _default:true_
-     * "duration": 
-       * "idle": 900, => Number (seconds), _default: 900 (15 minutes)_
-       * "ttl": 3600, => Number (seconds), _default: 3600 (1 hour)_
-       * "automaticRenewal": false => Boolean, _default: false_
-     * "cookies": 
-       * "prefixes": ["_Host","_Secure"], => Array, _default: "_Host","_Secure"_
-       * "name": "", => String
-       * "maxAge": 360000, => Number (milliseconds) _default: ttl * 1000_
-       * "httpOnly": true, => Boolean, _default: true_
-       * "secure": true, => Boolean, _default: true_
-       * "sameSite": "strict", => String, options: "strict", "weak" _default: 'strict'_
-       * "domain": null, => String, _default: null_
-       * "path": "/" => String, _default: '/'_
-    * "csrfSettings": 
-       * "secretLength": 64, => Number, _default: 64_
-       * "saltLength": 24, => Number, _default: 24_
-       * "ignoreMethods": ["head","options","get"], => Array, options: all http methods, _default: "head","options","get"_
-       * "allowHiddenToken": true, =>  Boolean, _default: true_
-       * "validateToken": true, => Boolean, _default: true_
-     * "concurrentLogins": false Boolean, _default: false_
+       * "**invalidOnLogout**": true, => Boolean, _default :true_
+       * "**regenerateOnAuth**": true, => Boolean, _default: true_
+       * "**forceLogoutOnWindowClose**": true => Boolean, _default:true_
+     * "**duration**": 
+       * "**idle**": 900, => Number (seconds), _default: 900 (15 minutes)_
+       * "**ttl**": 3600, => Number (seconds), _default: 3600 (1 hour)_
+       * "**automaticRenewal**": false => Boolean, _default: false_
+     * "**cookies**": 
+       * "**prefixes**": ["_Host","_Secure"], => Array, _default: "_Host","_Secure"_
+       * "**name**": "", => String
+       * "**maxAge**": 360000, => Number (milliseconds) _default: ttl * 1000_
+       * "**httpOnly**": true, => Boolean, _default: true_
+       * "**secure**": true, => Boolean, _default: true_
+       * "**sameSite**": "strict", => String, options: "strict", "weak" _default: 'strict'_
+       * "**domain**": null, => String, _default: null_
+       * "**path**": "/" => String, _default: '/'_
+    * "**csrfSettings**": 
+       * "**secretLength**": 64, => Number, _default: 64_
+       * "**saltLength**": 24, => Number, _default: 24_
+       * "**ignoreMethods**": ["head","options","get"], => Array, options: all http methods, _default: "head","options","get"_
+       * "**allowHiddenToken**": true, =>  Boolean, _default: true_
+       * "**validateToken**": true, => Boolean, _default: true_
+     * "**concurrentLogins**": false Boolean, _default: false_
