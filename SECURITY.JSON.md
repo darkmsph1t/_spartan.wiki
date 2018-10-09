@@ -1,4 +1,4 @@
-##what is security.json?
+## what is security.json?
 * security.json is the core artifact from the \_spartan app. After you answer a few questions about your app, spartan will generate this JSON file reflecting the security policy of your application based upon your answers. 
 
 ## policy makeup
@@ -79,3 +79,15 @@
        * "**allowHiddenToken**": true, =>  Boolean, _default: true_
        * "**validateToken**": true, => Boolean, _default: true_
      * "**concurrentLogins**": false Boolean, _default: false_
+### API Protection
+* "**apiPolicy**": 
+  * "**enabled**": true, => Boolean, _default: true_
+  * "**compensatingControl**": false, Boolean, _default: false_
+  * "**rateLimiting**": 
+     * "**maxRequests**": 500,
+     * "**withinTimeframe**": 60
+   * "**jwt**": 
+     * "**issuer**": null, => String, _default: null_
+     * "**audience**": null, => String, _default: null_
+     * "**exp**": 600, => Number (seconds), _default: 600_
+     * "**nbf**": null, => Date _"Not Before_, _default: null_
