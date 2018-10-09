@@ -84,8 +84,8 @@
   * "**enabled**": true, => Boolean, _default: true_
   * "**compensatingControl**": false, Boolean, _default: false_
   * "**rateLimiting**": 
-     * "**maxRequests**": 500,
-     * "**withinTimeframe**": 60
+     * "**maxRequests**": 500, => Number, _default: 500_
+     * "**withinTimeframe**": 60 => Number (minutes) _default: 60_
    * "**jwt**": 
      * "**issuer**": null, => String, _default: null_
      * "**audience**": null, => String, _default: null_
