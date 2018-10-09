@@ -23,7 +23,7 @@
 * "**compensatingControl**": false, => Boolean, _default: false_
 * "**authenticationPolicy**": 
    *  "**authenticationRequired**": true, => Boolean, _default: true_
-   * "supportedMethods": ["uname/passwd","oauth","saml","openid","jwt"], => Array, options: _ "uname/passwd","oauth","saml","openid","jwt"_ (can choose any/all of these), _default : uname/passwd, oauth_
+   * "**supportedMethods**": ["uname/passwd","oauth","saml","openid","jwt"], => Array, options: _ "uname/passwd","oauth","saml","openid","jwt"_ (can choose any/all of these), _default : uname/passwd, oauth_
    * "**passwords**":  => define your password policy
       * "**minLen**": 12, => Number (integer), _default: 12_
       * "**maxLen**": 24, => Number (integer), _default: 24_
