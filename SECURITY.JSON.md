@@ -91,3 +91,100 @@
      * "**audience**": null, => String, _default: null_
      * "**exp**": 600, => Number (seconds), _default: 600_
      * "**nbf**": null, => Date _"Not Before_, _default: null_
+### Headers
+ * "securityHeaders": 
+   * "enabled": true, => Boolean, _default: true_
+   * "compensatingControl": false, => Boolean, _default: false_
+   * "config": 
+   * "csp":
+     * "directives":
+       * "default-src": ["'self'"], => Array, _takes affect if lower directives aren't configured_, _default: 'self'_
+       * "media-src": ["'self'"],
+       * "base-uri": ["'self'"],
+       * "img-src": ["'self'"],
+       * "font-src": [
+            "'self'", "https://netdna.bootstrapcdn.com/bootstrap/3.0.2/fonts/glyphicons-halflings-regular.woff",
+            "https://netdna.bootstrapcdn.com/font-awesome/4.0.3/fonts/fontawesome-webfont.woff?v=4.0.3"],
+       * "connect-src": [ "'self'"],
+       * "object-src": ["'self'"],
+       * "plugin-types": ["'not.set.if.obj-src.is.not.set'"],
+       * "child-src": [ "'self'"],
+       * "frame-src": ["'self'"],
+       * "frame-ancestors": ["'none'"],
+       * "manifest-src": ["'self'"],
+       * "worker-src": ["'none'"],
+       * "script-src": ["'self'", unsafe-eval, unsafe-inline, 
+                     "'sha256-mFk0pxAPYdPqajE94Zgp/eiUkB1QNehaPCv6Fbwp63Y='"], => Array, _can include additional hash values (from browser) in addition to unsafe-eval & unsafe-inline keywords
+       * "style-src": ["'self'", unsafe-eval, unsafe-inline, "'sha256-oDvGfLggf2wgchTO+aYM3DS6uWFoJ4lO+9FZhrId/rM='"]
+    * "upgradeInsecureRequests": true, => Boolean, _default: true_
+    * "blockAllMixedContent": true, => Boolean, _default: true_
+      * "requireSriFor": 
+         * "scripts": true, => Boolean, _default: true_
+         * "styles": true => Boolean, _default: true_
+      * "sandbox": 
+        * "enable": true, => Boolean, _default: true_
+        * "allow-popups": true, => Boolean, _default: true_
+        * "allow-top-navigation": true, => Boolean, _default: true_
+        * "allow-same-origin": true, => Boolean, _default: true_
+        * "allow-forms": false, => Boolean, _default: false_
+        * "allow-pointer-lock": true, => Boolean, _default: true_
+        * "allow-scripts": true => Boolean, _default: true_
+      * "reflectedXSS":
+        * "allow": false, => Boolean, _default: false_
+        * "block": true, => Boolean, _default: true_
+        * "filter": false => Boolean, _default: false_
+      * "reportUri":
+         * "default": "enabled", => String, _default: "enabled"_
+         * "uriLocation": "/cspviolations", => String, _default: "/cspviolations"_
+         * "port": 3030, => Number, default: 3030
+       * "reportOnly": true, => Boolean, _default: true_
+       * "useNonce": false, => Boolean, _default: false_
+       * "useHash": false => Boolean, _default: false_
+    * "mimeSettings":
+      * "mimeTypes": [ "text/html", "application/json", "image/jpg", "image/png"], => Array, _options: std mime-types_
+        "contentEncoding": "gzip",
+        "characterEncoding": "utf-8",
+        "xContentTypeOptions": "nosniff"
+      },
+      "strictTransportSecurity": {
+        "enabled": true,
+        "includeSubDomains": true,
+        "preload": false,
+        "maxAge": 31536000
+      },
+      "preventClickJacking": true,
+      "referrals": {
+        "enabled": true,
+        "options": {
+          "noReferer": true,
+          "noOnDowngrade": false,
+          "originOnly": false,
+          "originOnCross": false,
+          "unsafeUrl": false
+        }
+      },
+      "xssProtection": {
+        "enabled": true,
+        "mode": [
+          1,
+          "block"
+        ]
+      }
+    },
+    "caching": {
+      "enabled": true,
+      "compensatingControl": false,
+      "routeOverload": false,
+      "cacheControl": [
+        "no-cache",
+        "no-store",
+        "no-transform",
+        "must-revalidate",
+        "max-age=0"
+      ],
+      "pragma": "no-cache",
+      "eTags": {
+        "enabled": true,
+        "strength": "strong"
+      },
+      * "**vary**": ["origin", "host","referer"] => 
